@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Web browser hijack",
+    "description": "Replaces the browser that `dsh web` opens at startup. When automatic browser opening is enabled, this plugin suppresses the system default browser and instead launches the browser executable you set, passing your extra arguments before and after the Web UI URL. Configure it on the Plugins page: Browser path, Arguments before URL, Arguments after URL, and Allow under SSH. Leaving the browser path empty falls back to the system default browser; running with --no-open still opens nothing. Windows is validated first; other platforms fall back to their native default opener.",
+    "detail": "docs/DETAIL.md"
+  }
+}
