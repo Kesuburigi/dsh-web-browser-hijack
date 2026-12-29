@@ -1,0 +1,23 @@
+# dsh-web-browser-hijack — 劫持 `dsh web` 启动时自动打开的浏览器。
+#
+# 工作方式：
+#   1) 覆盖内置 `web-runtime` 行的 `openBrowser` 为 false，阻止它用系统默认浏览器打开；
+#   2) 插入本插件：监听 `webserver/entry-url` 事件，用配置的浏览器可执行文件打开该入口 URL，
+#      URL 前/后各可附加自定义命令行参数。
+#
+# ⚠ 版本兼容：patch 会“整体替换”匹配行的 config（不深合并），因此这里重述了当前
+#   `web-runtime` 的全部字段（publicUrl / surfaceContext / openBrowser / printUrl）。
+#   如果升级 DSH 后 `web-runtime` 新增了 config 字段，需要在此同步补上，否则新字段会退回默认值。
+#   核对方法见 README 的「版本兼容」一节。
+- id: web-runtime
+  name: '@deepseek-ai/dsh-web-app'
+  inject: [webStartup]
+  config:
+    publicUrl: !!js ctx.webStartup.publicUrl
+    surfaceContext: true
+    openBrowser: false
+    printUrl: true
+
+- insert:
+    - id: web-browser-hijack
+      name: 'dsh-web-browser-hijack'
