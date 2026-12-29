@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" rx="20" fill="#f3f5f9"/>
+  <!-- left: dsh web panel -->
+  <rect x="60" y="70" width="180" height="160" rx="14" fill="#ffffff" stroke="#b7c3d2" stroke-width="2"/>
+  <rect x="60" y="70" width="180" height="30" rx="14" fill="#e7edf5"/>
+  <circle cx="78" cy="85" r="4" fill="#c3cdda"/>
+  <rect x="82" y="120" width="130" height="8" rx="4" fill="#d6dde7"/>
+  <rect x="82" y="140" width="100" height="8" rx="4" fill="#e0e5ed"/>
+  <rect x="82" y="160" width="120" height="8" rx="4" fill="#e0e5ed"/>
+  <!-- arrow to chosen browser -->
+  <path d="M270 150 H342" fill="none" stroke="#247bbf" stroke-width="4" stroke-linecap="round"/>
+  <path d="M328 138 L342 150 L328 162" fill="none" stroke="#247bbf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- right: custom browser window -->
+  <rect x="372" y="60" width="208" height="180" rx="14" fill="#ffffff" stroke="#247bbf" stroke-width="3"/>
+  <rect x="372" y="60" width="208" height="34" rx="14" fill="#e9f2fb"/>
+  <circle cx="392" cy="77" r="4" fill="#9dbede"/>
+  <rect x="404" y="72" width="150" height="10" rx="5" fill="#cfe0f2"/>
+  <rect x="394" y="112" width="164" height="12" rx="6" fill="#e3ebf5"/>
+  <rect x="394" y="136" width="120" height="8" rx="4" fill="#e0e5ed"/>
+  <rect x="394" y="156" width="140" height="8" rx="4" fill="#e0e5ed"/>
+  <!-- badge marking the custom launch -->
+  <circle cx="476" cy="210" r="16" fill="#1f9d6b"/>
+  <path d="M468 210 H484 M478 204 L484 210 L478 216" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
